@@ -1,0 +1,2 @@
+<img width="1919" height="1026" alt="Screenshot 2026-04-24 112004" src="https://github.com/user-attachments/assets/f45e4b68-bd1f-48a0-9974-bb10886f3f41" />
+on this page you can add a task you can add the title of the task and a description for it then you must set the time and date for the task setting the time and date will send you a notification when the specified time for the task comes click add task and refresh on the homepage you should be able to see your task
